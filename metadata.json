@@ -1,0 +1,6 @@
+{
+  "name": "Predictive Analytics Platform",
+  "description": "An interactive environment to preprocess historical datasets, build regression or time-series prediction models, evaluate forecasting accuracy, and receive Gemini-powered trend analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
